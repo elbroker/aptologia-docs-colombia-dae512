@@ -1,4 +1,4 @@
-# Estudios de vivienda: Francia — Aptología (1509 estudios)
+# Estudios de vivienda: Colombia — Aptología (1510 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -1108,6 +1108,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Brest (Francia) vs Seixal (Portugal): Seixal (Portugal) es 2,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-brest-fr-vs-seixal-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-brest-fr-vs-seixal-pt>
 - [Venta en Brest (Francia) vs São Vicente (Brasil): Brest (Francia) es 3,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-brest-fr-vs-sao-vicente-br.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-brest-fr-vs-sao-vicente-br>
 - [Venta en Brest (Francia) vs Vieira do Minho (Portugal): Vieira do Minho (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](comparar-venta-brest-fr-vs-vieira-do-minho-pt.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-brest-fr-vs-vieira-do-minho-pt>
+- [Venta en Bucaramanga (Colombia) vs New Westminster (Canadá): New Westminster (Canadá) es 3,8 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-new-westminster-ca.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-new-westminster-ca>
 - [Venta en Bucaramanga (Colombia) vs Quilmes (Argentina): Bucaramanga (Colombia) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-bucaramanga-co-vs-quilmes-ar.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-bucaramanga-co-vs-quilmes-ar>
 - [Venta en Béziers (Francia) vs Caracas (Venezuela): Caracas (Venezuela) es 1,4 veces más cara en dólares (diciembre de 2026)](comparar-venta-beziers-fr-vs-caracas-ve.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-beziers-fr-vs-caracas-ve>
 - [Venta en Béziers (Francia) vs Guayaquil (Ecuador): Béziers (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](comparar-venta-beziers-fr-vs-guayaquil-ec.md) — estudio: <https://www.aptologia.com/estudios/comparar-venta-beziers-fr-vs-guayaquil-ec>
